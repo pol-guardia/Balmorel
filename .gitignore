@@ -1,3 +1,22 @@
+# Ignore shell firewall script and diagnostic/profiling files
+run_balmorel_safe.sh
+balmorel_metrics.csv
+balmorel_profile.txt
+balmorel_run.txt
+
+# Ignore TODOs file
+TODOs.md
+
+
+# Ignored by extension
+*.lst
+*.log
+*.lxi
+*.pf
+*.log~1
+*.log~2
+*.log~3
+*.gsp
 **/*.~*
 **/*.gdx
 **/*.accdb
@@ -12,20 +31,16 @@
 **/*.gpr
 **/*.dat
 **/*.cmd
+
+# Ignored folders
+/base/bui/gamsscr/*.*
 **/data
 **/data/*.inc
 **/model/Balmorel.l*
 **/output/economic/*.*
-/base/bui/gamsscr/*.*
-*.gsp
 base/data/.gitignore
 base/data/README.md
-*.lst
-*.log
-*.lxi
-*.pf
-*.log~1
-*.log~2
-*.log~3
+base/model/225a/*
+
 build
 %batfileMERGEWITHBASE%

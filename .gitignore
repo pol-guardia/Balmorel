@@ -31,6 +31,7 @@ TODOs.md
 **/*.gpr
 **/*.dat
 **/*.cmd
+*:Zone.Identifier
 
 # Ignored folders
 /base/bui/gamsscr/*.*
